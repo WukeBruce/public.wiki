@@ -10,7 +10,11 @@ h2. [[学习手册]]
 
 > http://ffmpeg.org/about.html
 
+> https://blog.csdn.net/leixiaohua1020/article/details/15811977
+
 * python学习
 > https://docs.python.org/2.7/tutorial/
+
+
 
 
