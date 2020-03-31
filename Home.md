@@ -15,6 +15,9 @@ h2. [[学习手册]]
 * python学习
 > https://docs.python.org/2.7/tutorial/
 
+* 内核链表
+> https://www.cnblogs.com/litifeng/p/7690585.html
+
 
 
 
